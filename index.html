@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ambassadorship Voting Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+    .container { background: white; padding: 20px; max-width: 400px; margin: auto; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; border-radius: 5px; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Ambassadorship Vote Form</h2>
+  <p>Choose your candidate — vote wisely!</p>
+
+  <form action="https://formspree.io/f/yourendpoint" method="POST">
+    <label><input type="radio" name="candidate" value="Eric Richard" required> Eric Richard</label><br>
+    <label><input type="radio" name="candidate" value="Emmanuala Roland"> Emmanuala Roland</label><br>
+    <label><input type="radio" name="candidate" value="Mary Peter"> Mary Peter</label><br>
+    <label><input type="radio" name="candidate" value="Samuel Autor"> Samuel Autor</label><br>
+    <label><input type="radio" name="candidate" value="Chris Hillary"> Chris Hillary</label><br>
+    <label><input type="radio" name="candidate" value="Sonia Watts"> Sonia Watts</label><br>
+    <label><input type="radio" name="candidate" value="Charlse Micheal"> Charlse Micheal</label><br>
+    <label><input type="radio" name="candidate" value="John John"> John John</label><br><br>
+
+    <button type="submit">Submit Vote</button>
+  </form>
+</div>
+
+</body>
+</html>
+
